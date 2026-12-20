@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  background: #f4f6fb;
+  color: #222;
+}
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px; }
+
+/* 통계 */
+.stats { display: flex; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
+.stat { background: #fff; border: 1px solid #dde3ee; border-radius: 10px; padding: 8px 14px; }
+.stat b { font-size: 18px; color: #1e3a5f; }
+.bar { height: 10px; background: #e3e8f2; border-radius: 999px; overflow: hidden; }
+.bar > div { height: 100%; background: #2563eb; }
+.notice { background: #fff7d6; border: 1px solid #f1d98a; border-radius: 8px; padding: 8px 12px; }
+
+/* 카드 */
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+}
+.book-card { background: #fff; border: 1px solid #dde3ee; border-radius: 12px; padding: 14px; }
+.book-card h3 { margin: 0 0 4px; font-size: 16px; }
+.author { font-size: 13px; color: #667; margin: 4px 0; }
+.stars { color: #f59e0b; letter-spacing: 1px; margin: 4px 0; }
+.status { font-size: 13px; margin: 4px 0; }
+.best {
+  display: inline-block; font-size: 11px; padding: 1px 8px; margin-left: 6px;
+  border-radius: 999px; background: #1e3a5f; color: #fff;
+}
+.empty { color: #999; font-size: 14px; }
+*{box-sizing:border-box}
+.header{background:#1e3a5f;color:white}.header-inner{max-width:900px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:15px 16px;font-weight:700}
+nav{display:flex;gap:18px;font-size:14px}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
+main{max-width:900px}h1{margin:8px 0;color:#1e3a5f}.subtitle,.result{color:#667085;font-size:14px}.stats{margin-top:22px}.stat{flex:1;white-space:nowrap}.bar{margin:8px 0 18px}
+button,input,select{font:inherit}button{cursor:pointer;border:1px solid #dde3ee;border-radius:8px;padding:7px 12px;background:white;color:#1e3a5f}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.primary,.tabs button[aria-pressed=true]{background:#2563eb;color:white;border-color:#2563eb}button:disabled{opacity:.5;cursor:default}
+.toolbar,.tabs,.card-actions{display:flex;gap:8px;flex-wrap:wrap}.toolbar input{flex:1;min-width:120px}.toolbar input,.book-form input,.book-form select{border:1px solid #ccd6e6;border-radius:8px;padding:9px;background:white;color:#222}
+.tabs{margin:15px 0 0}.book-card{display:flex;flex-direction:column;gap:3px}.book-card h3{line-height:1.4}.book-card h3 a{color:#1e3a5f}.stars button{border:0;background:none;padding:0 2px;color:#d97706;font-size:20px}.card-actions{margin-top:auto;padding-top:8px}.card-actions button{font-size:12px;padding:5px 8px}.book-grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+.book-form{background:white;padding:14px;border:1px solid #dde3ee;border-radius:10px;display:grid;gap:10px;margin-top:12px}.book-form label{display:grid;gap:4px;font-size:14px}.detail{background:white;padding:22px;border:1px solid #dde3ee;border-radius:12px;margin-top:18px}section h2{font-size:20px;color:#1e3a5f;margin:20px 0 10px}
+@media(max-width:480px){.stat{padding:8px;font-size:12px}.stat b{font-size:16px}.book-grid{grid-template-columns:1fr}}
